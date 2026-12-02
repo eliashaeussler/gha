@@ -3,6 +3,9 @@
 	"extends": [
 		"local>eliashaeussler/renovate-config"
 	],
+	"constraints": {
+		"php": "8.5.*"
+	},
 	"packageRules": [
 		{
 			"matchDepNames": [
