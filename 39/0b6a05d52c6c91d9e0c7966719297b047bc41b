@@ -1,0 +1,16 @@
+.github/workflows/ci.yaml
+  h_a1c258d8beeba3 31
+renovate.json
+  h_a1c258d8beeba3 6-8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "390b6a05d52c6c91d9e0c7966719297b047bc41b",
+  "prompts": {},
+  "humans": {
+    "h_a1c258d8beeba3": {
+      "author": "Elias Häußler <elias@haeussler.dev>"
+    }
+  }
+}
