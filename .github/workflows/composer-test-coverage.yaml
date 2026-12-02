@@ -7,6 +7,10 @@ on:
         description: 'Composer command to execute'
         default: 'test:coverage'
         type: string
+      php-version:
+        description: 'PHP version to use (defaults to "latest")'
+        default: latest
+        type: string
       build-command:
         description: 'Optional npm command to execute in order to prebuild assets'
         type: string
@@ -52,6 +56,7 @@ jobs:
       - name: 'Setup PHP'
         uses: eliashaeussler/gha/.github/actions/setup-php@1.1.32
         with:
+          php-version: ${{ inputs.php-version }}
           coverage: ${{ inputs.coverage-driver }}
 
       - name: 'Build assets'
