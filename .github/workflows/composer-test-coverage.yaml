@@ -49,19 +49,19 @@ jobs:
 
     steps:
       - name: 'Checkout'
-        uses: eliashaeussler/gha/.github/actions/checkout@1.1.32
+        uses: eliashaeussler/gha/.github/actions/checkout@1.1.33
         with:
           allowed-endpoints: ${{ inputs.allowed-endpoints }}
 
       - name: 'Setup PHP'
-        uses: eliashaeussler/gha/.github/actions/setup-php@1.1.32
+        uses: eliashaeussler/gha/.github/actions/setup-php@1.1.33
         with:
           php-version: ${{ inputs.php-version }}
           coverage: ${{ inputs.coverage-driver }}
 
       - name: 'Build assets'
         if: ${{ inputs.build-command }}
-        uses: eliashaeussler/gha/.github/actions/build-assets@1.1.32
+        uses: eliashaeussler/gha/.github/actions/build-assets@1.1.33
         with:
           command: ${{ inputs.build-command }}
 
@@ -70,7 +70,7 @@ jobs:
         run: sudo /etc/init.d/mysql start
 
       - name: 'Install Composer packages'
-        uses: eliashaeussler/gha/.github/actions/composer-install@1.1.32
+        uses: eliashaeussler/gha/.github/actions/composer-install@1.1.33
 
       - name: 'Resolve coverage path'
         id: coverage
@@ -89,7 +89,7 @@ jobs:
         run: mkdir -p "$COVERAGE_PATH"
 
       - name: 'Run tests'
-        uses: eliashaeussler/gha/.github/actions/composer-tests@1.1.32
+        uses: eliashaeussler/gha/.github/actions/composer-tests@1.1.33
         with:
           command: ${{ inputs.test-command }}
 
@@ -112,7 +112,7 @@ jobs:
 
     steps:
       - name: 'Checkout'
-        uses: eliashaeussler/gha/.github/actions/checkout@1.1.32
+        uses: eliashaeussler/gha/.github/actions/checkout@1.1.33
 
       - name: 'Download coverage artifact'
         id: download
