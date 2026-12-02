@@ -1,0 +1,16 @@
+.github/workflows/composer-test-coverage.yaml
+  h_a1c258d8beeba3 10-13,59
+.github/workflows/typo3-test-coverage.yaml
+  h_a1c258d8beeba3 6-9,64
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "02f7987e749a2ee402620e431896b5660fa6bfc2",
+  "prompts": {},
+  "humans": {
+    "h_a1c258d8beeba3": {
+      "author": "Elias Häußler <elias@haeussler.dev>"
+    }
+  }
+}
