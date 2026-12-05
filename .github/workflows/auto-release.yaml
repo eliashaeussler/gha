@@ -106,7 +106,7 @@ jobs:
       - name: 'Setup PHP'
         uses: eliashaeussler/gha/.github/actions/setup-php@1.1.33
         with:
-          php-version: 8.5
+          php-version: 8.6
 
       - name: 'Install Composer packages'
         uses: eliashaeussler/gha/.github/actions/composer-install@1.1.33
