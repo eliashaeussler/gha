@@ -23,7 +23,7 @@ jobs:
     secrets:
       devguard-token: ${{ secrets.DEVGUARD_TOKEN }}
 
-    uses: l3montree-dev/devguard-ci-components/.github/workflows/secret-scanning.yml@f90946634bfd7c3bd42d6265b7ffbfb68c0b9004 # v1.20.1
+    uses: l3montree-dev/devguard-ci-components/.github/workflows/secret-scanning.yml@a137f673a063c6be9faeeb37791b8c1587bc82d2 # v1.21.0
     with:
       devguard-asset-name: ${{ inputs.devguard-asset-name }}
 
@@ -33,7 +33,7 @@ jobs:
     secrets:
       devguard-token: ${{ secrets.DEVGUARD_TOKEN }}
 
-    uses: l3montree-dev/devguard-ci-components/.github/workflows/software-composition-analysis.yml@f90946634bfd7c3bd42d6265b7ffbfb68c0b9004 # v1.20.1
+    uses: l3montree-dev/devguard-ci-components/.github/workflows/software-composition-analysis.yml@a137f673a063c6be9faeeb37791b8c1587bc82d2 # v1.21.0
     with:
       devguard-asset-name: ${{ inputs.devguard-asset-name }}
 
@@ -43,6 +43,6 @@ jobs:
     secrets:
       devguard-token: ${{ secrets.DEVGUARD_TOKEN }}
 
-    uses: l3montree-dev/devguard-ci-components/.github/workflows/static-application-security-testing.yml@f90946634bfd7c3bd42d6265b7ffbfb68c0b9004 # v1.20.1
+    uses: l3montree-dev/devguard-ci-components/.github/workflows/static-application-security-testing.yml@a137f673a063c6be9faeeb37791b8c1587bc82d2 # v1.21.0
     with:
       devguard-asset-name: ${{ inputs.devguard-asset-name }}
